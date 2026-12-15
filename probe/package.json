@@ -1,0 +1,21 @@
+{
+  "name": "p2p-nat-probe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal libp2p NAT-traversal probe: can two nodes on different networks connect, and is the result DIRECT or RELAYED?",
+  "dependencies": {
+    "libp2p": "^3.5.6",
+    "@libp2p/tcp": "^11.0.35",
+    "@libp2p/circuit-relay-v2": "^4.2.20",
+    "@libp2p/identify": "^4.1.21",
+    "@libp2p/dcutr": "^3.0.35",
+    "@libp2p/autonat": "^3.0.35",
+    "@libp2p/ping": "^3.1.20",
+    "@libp2p/noise": "^17.0.13",
+    "@libp2p/yamux": "^8.0.13",
+    "@libp2p/bootstrap": "^12.0.41",
+    "@libp2p/kad-dht": "^16.4.14",
+    "@multiformats/multiaddr": "^13.0.3"
+  }
+}
